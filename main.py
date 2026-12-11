@@ -24,6 +24,7 @@ TEXT = (
 
 
 def main() -> None:
+    # The whole entry is the letter above; just write it out.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT + "\n")

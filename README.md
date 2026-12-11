@@ -6,7 +6,11 @@
 
 Entry for the make.fun competition **Write the Letter a Friend Needs After Their First Crypto Mistake**.
 
-A short letter to a friend after a first crypto mistake. It names the shame without lecturing, keeps one lesson — never make a second decision while the first still hurts — and ends with coffee and a shared story, so the friend feels accompanied rather than corrected.
+A short letter to a friend after a first crypto mistake. It names the
+shame without lecturing, keeps one lesson -- never make a second decision
+while the first still hurts -- and ends with coffee and a shared story,
+so the friend feels accompanied rather than corrected. Warmth over
+cleverness: panic is a terrible co-pilot, but it gets bored unfed.
 
 ## Run
 
@@ -15,8 +19,8 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes the entry text to `/output/entry.txt`, inside the
-competition gate of 1-700 UTF-8 characters.
+`main.py` writes the letter to `/output/entry.txt`, inside the
+competition gate of 1-700 UTF-8 characters (the letter is 597).
 
 ## About
 
